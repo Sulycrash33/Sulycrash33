@@ -7,7 +7,7 @@ I turn real problems in African institutions and communities into working softwa
 ## What I build
 
 **Education**
-- **ClashFree** · Live: generates lecture and exam timetables with no student, lecturer or hall clashes. In use at universities as ScheduleFlex.
+- **ClashFree** · Live: generates lecture and exam timetables with no student, lecturer or hall clashes. Delivered to universities as their own branded edition, ScheduleFlex.
 - **Learning and campus systems** · Live: a learning platform with CBT exams and QR attendance, an academic calendar with live updates, official notices verifiable by QR code, and anonymous course and service ratings.
 - **Asset Management** · Live: a barcode and QR register for every physical asset across a multi-campus university, scanned from an ordinary phone.
 
