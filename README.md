@@ -1,28 +1,38 @@
 # Suleiman Abdullahi
 
-**Founder, 9Pluratech** · Lecturer · Suleja, Nigeria
+**Founder & CEO, 9Pluratech** · Product builder · Lecturer · Abuja, Nigeria
 
-I build software for Nigerian institutions: universities, colleges and the services that run them. Mobile-first, built for real conditions (patchy data, shared phones, paper-first offices), and handed over in a form the institution can run itself.
+I turn real problems in African institutions and communities into working software: from timetables and learning systems for universities to safe ride-sharing, confidential mental-health support and faith-based learning. Every product is mobile-first, built for real conditions (patchy data, shared phones, paper-first offices), and designed so the people who use it can run it themselves.
 
-## What I've built
+## What I build
 
-| Product | What it does | Status |
-|---|---|---|
-| **ClashFree** | Generates lecture and exam timetables with no student, lecturer or hall clashes. Runs as ScheduleFlex at two federal and state universities | In use with institutions |
-| **NSUK Asset Management** | Barcode/QR register for every physical asset across a university's four campuses, scanned from an ordinary phone | Live, recording real assets |
-| **NSUK Learn** | Learning system with CBT exams, QR attendance and the university's own grading scale | Demo live |
-| **NSUK Calendar · Bulletin · Feedback** | The academic calendar online with versions; official notices verifiable by QR; anonymous ratings and a tracked complaints box | Live |
-| **WhoShowedUp** | Attendance in three seconds: a rotating code plus the phone's own fingerprint or face lock | Live test copy |
-| **AlongTogether** | Booked shared rides in checked cars, with ride codes, family tracking and SOS | Live demo |
-| **ILM Hunt** | Islamic learning game: quizzes, solo challenges and multiplayer rooms | Live at ilmhunt.app |
-| **Beyond Service** | Confidential, offline mental-fitness app for uniformed services | In testing |
+**Education**
+- **ClashFree**: generates lecture and exam timetables with no student, lecturer or hall clashes. In use at universities as ScheduleFlex.
+- **Learning and campus systems**: a learning platform with CBT exams and QR attendance, an academic calendar with live updates, official notices verifiable by QR code, and anonymous course and service ratings.
+- **Asset Management**: a barcode and QR register for every physical asset across a multi-campus university, scanned from an ordinary phone.
 
-Most repositories are private client work. Demos are available on request.
+**Work and community**
+- **WhoShowedUp**: attendance in three seconds for classes, churches, mosques, events and shifts, confirmed by the phone's own fingerprint or face lock.
+- **ILM Hunt**: an Islamic learning game with quizzes, solo challenges and multiplayer rooms. [ilmhunt.app](https://www.ilmhunt.app)
+
+**Mobility and safety**
+- **AlongTogether**: booked shared rides in checked cars, with ride codes, family trip tracking and SOS, set up city by city across Africa.
+
+**Health and public service**
+- **Beyond Service**: a confidential, offline mental-fitness app for uniformed services, with nothing personal leaving the phone.
+
+Most of this work is private client or product code. Demos and case studies are available on request.
+
+## How I work
+
+- Start from the real workflow, not the software: who uses it, on what phone, with what data.
+- Ship to a live copy early, test with real users, and hand over with handbooks and training.
+- Security and privacy by design: rules enforced in the database, anonymity where it matters.
 
 ## Stack
 
-Next.js · React · TypeScript · Tailwind CSS · PostgreSQL (Prisma, Neon, Supabase) · Vercel · PHP/Moodle
+Next.js · React · TypeScript · Tailwind CSS · PostgreSQL (Prisma, Neon, Supabase) · PHP · Vercel
 
 ## Contact
 
-sulycrash33@gmail.com
+sulycrash33@gmail.com · Open to partnerships with institutions, governments and investors.
